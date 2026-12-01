@@ -67,7 +67,7 @@ redirect_from:
 
 <p>My research is in grounding powerful vision and language models in the physical laws and constraints of the real world, while also giving a human the ability to better interact and control the model. I focus on <strong>image/video enhancement using generative AI</strong>, working at the intersection of generative modeling, image/video restoration, and computational imaging.</p>
 
-<p>I believe the power of AI is only effective if it is better controlled and interactive with a human user. Following this philosophy, I have contributed to research directions including <a href="https://stanleychangroup.github.io/FlowSteer-CVPRF2026/">FlowSteer</a>, <a href="https://yuyuanspace.com/SeeU/">SeeU</a>, and <a href="https://yuyuanspace.com/NewtonGen/">NewtonGen</a>.<br>
+<p>I believe the power of AI is only effective if it is better controlled and interactive with a human user. Following this philosophy, I have contributed to research directions including <a href="https://tharindu-nirmal.github.io/HierarchyInMotion/">HierarchyInMotion</a>, <a href="https://stanleychangroup.github.io/FlowSteer-CVPRF2026/">FlowSteer</a>, <a href="https://yuyuanspace.com/SeeU/">SeeU</a>, and <a href="https://yuyuanspace.com/NewtonGen/">NewtonGen</a>.<br>
 <span style="color:#c6453d;"><strong>I am actively searching for internships for Summer 2027.</strong></span><br>
 I'm always happy to collaborate and make new friends — feel free to reach out!</p>
 
@@ -91,6 +91,13 @@ I'm always happy to collaborate and make new friends — feel free to reach out!
        	<col span="1" style="width: 20%;">
        	<col span="1" style="width: 80%;">
     </colgroup>
+
+	<tr>
+    	<td style = "border: none;color:blue;font-size:15px;">November 2026</td>
+    	<td style = "border: none;font-size:15px;"> 
+		Our latest project, <a href="https://tharindu-nirmal.github.io/HierarchyInMotion/"><b>Hierarchy in Motion</b></a>, is released on <a href="https://arxiv.org/abs/2611.35268">arXiv</a>!
+		</td> 	
+	</tr>
 
 	<tr>
     	<td style = "border: none;color:blue;font-size:15px;">January 2026</td>
@@ -232,6 +239,20 @@ I'm always happy to collaborate and make new friends — feel free to reach out!
 <div class="research-list">
 
   <h3 class="research-subtitle">Generative Images/Video</h3>
+
+  <!-- Research item 0 -->
+  <div class="research-item">
+    <img src="../images/HierarchyInMotion.gif" alt="Hierarchy in Motion teaser: camera control (pan right 90 degrees) and subject control (dragging a flamingo while the camera turns)" class="research-thumb" />
+    <div>
+      <h3>Hierarchy in Motion: Continuous Control of Discrete Autoregressive Video</h3>
+      <p><b>Tharindu Wickremasinghe</b>, Zeeshan Nadir, Harshana Weligampola, Yu Yuan, Stanley H. Chan.</p>
+      <p><i>arXiv preprint, 2026</i>
+        <a href="https://tharindu-nirmal.github.io/HierarchyInMotion/">project</a> /
+        <a href="https://arxiv.org/abs/2611.35268">arXiv</a> /
+        <a href="https://github.com/Tharindu-Nirmal/HierarchyInMotion">code</a>
+      </p>
+    </div>
+  </div>
 
   <!-- Research item 1 -->
   <div class="research-item">
