@@ -5,6 +5,11 @@ permalink: /publications/
 author_profile: true
 ---
 
+<b> Hierarchy in Motion: Continuous Control of Discrete Autoregressive Video </b><br/>
+<b>Tharindu Wickremasinghe</b>, Zeeshan Nadir, Harshana Weligampola, Yu Yuan, Stanley H. Chan.<br/>
+2026 arxiv. <br/>
+[[arxiv](https://arxiv.org/abs/2611.35268)]
+
 <b> FlowSteer: Conditioning Flow Field for Consistent Image Restoration </b><br/>
 <b>Tharindu Wickremasinghe</b>, Chenyang Qi, Harshana Weligampola, Zhengzhong Tu, Stanley H. Chan.<br/>
 CVPR 2026 (Findings). <br/>
